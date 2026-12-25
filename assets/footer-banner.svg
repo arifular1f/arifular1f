@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="92" viewBox="0 0 960 92" fill="none" role="img">
+  <title>Maruf Khan — arifular1f.xyz</title>
+  <defs>
+    <linearGradient id="fbg" x1="0" y1="0" x2="960" y2="92" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#05090e"/>
+      <stop offset="50%" stop-color="#08141c"/>
+      <stop offset="100%" stop-color="#051314"/>
+    </linearGradient>
+    <linearGradient id="fline" x1="0" y1="0" x2="960" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00ff9d" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#00ff9d" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="958" height="90" rx="16" fill="url(#fbg)" stroke="#1a2938" stroke-width="1.2"/>
+  <rect x="120" y="1" width="720" height="2" fill="url(#fline)"/>
+  <text x="34" y="42" fill="#f8fafc" font-family="'SF Pro Display','Segoe UI',-apple-system,BlinkMacSystemFont,Roboto,Helvetica,Arial,sans-serif" font-size="16" font-weight="700">Built with precision by Maruf Khan</text>
+  <text x="34" y="65" fill="#64748b" font-family="'JetBrains Mono','SF Mono','Fira Code','Cascadia Code',Consolas,monospace" font-size="11.5">iOS &amp; Android Engineering · Cybersecurity Research · Automation</text>
+  <rect x="720" y="26" width="208" height="40" rx="20" fill="#07261e" stroke="#00ff9d" stroke-width="1.2"/>
+  <circle cx="744" cy="46" r="4" fill="#00ff9d"/>
+  <text x="758" y="50.5" fill="#6ee7b7" font-family="'JetBrains Mono','SF Mono','Fira Code','Cascadia Code',Consolas,monospace" font-size="13" font-weight="700">arifular1f.xyz ↗</text>
+</svg>

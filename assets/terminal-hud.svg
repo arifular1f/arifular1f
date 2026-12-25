@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="326" viewBox="0 0 960 326" fill="none" role="img">
+  <title>Maruf Khan — Operator Terminal &amp; Core Telemetry</title>
+  <defs>
+    <linearGradient id="tbg" x1="0" y1="0" x2="960" y2="326" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#060a10"/>
+      <stop offset="100%" stop-color="#0a121c"/>
+    </linearGradient>
+    <linearGradient id="tborder" x1="0" y1="0" x2="960" y2="326" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="50%" stop-color="#00ff9d" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="1" y="1" width="958" height="324" rx="18" fill="url(#tbg)" stroke="url(#tborder)" stroke-width="1.2"/>
+
+  <!-- Left Window: Obsidian Terminal -->
+  <rect x="20" y="20" width="504" height="286" rx="13" fill="#05080d" stroke="#162230" stroke-width="1"/>
+  <path d="M20 33a13 13 0 0 1 13-13h478a13 13 0 0 1 13 13v22H20V33z" fill="#0b121b"/>
+  <line x1="20" y1="55" x2="524" y2="55" stroke="#162230" stroke-width="1"/>
+  <circle cx="40" cy="37.5" r="5" fill="#ff5f56"/>
+  <circle cx="58" cy="37.5" r="5" fill="#ffbd2e"/>
+  <circle cx="76" cy="37.5" r="5" fill="#27c93f"/>
+  <text x="272" y="41.5" text-anchor="middle" fill="#64748b" font-family="'JetBrains Mono','SF Mono','Fira Code','Cascadia Code',Consolas,monospace" font-size="11.5" font-weight="600">maruf@arifular1f — zsh — profile.json</text>
+
+  <!-- Terminal Body -->
+  <text x="38" y="82" fill="#00ff9d" font-family="'JetBrains Mono','SF Mono','Fira Code','Cascadia Code',Consolas,monospace" font-size="12" font-weight="700">❯ cat operator.config.json</text>
+  <text x="38" y="106" fill="#475569" font-family="'JetBrains Mono','SF Mono','Fira Code','Cascadia Code',Consolas,monospace" font-size="12">{</text>
+
+  <text x="54" y="128" fill="#38bdf8" font-family="'JetBrains Mono','SF Mono','Fira Code','Cascadia Code',Consolas,monospace" font-size="12">"name"</text>
+  <text x="148" y="128" fill="#64748b" font-family="'JetBrains Mono','SF Mono','Fira Code','Cascadia Code',Consolas,monospace" font-size="12">:</text>
+  <text x="162" y="128" fill="#e2e8f0" font-family="'JetBrains Mono','SF Mono','Fira Code','Cascadia Code',Consolas,monospace" font-size="12">"Maruf Khan (@arifular1f)",</text>
+
+  <text x="54" y="150" fill="#38bdf8" font-family="'JetBrains Mono','SF Mono','Fira Code','Cascadia Code',Consolas,monospace" font-size="12">"website"</text>
+  <text x="148" y="150" fill="#64748b" font-family="'JetBrains Mono','SF Mono','Fira Code','Cascadia Code',Consolas,monospace" font-size="12">:</text>
+  <text x="162" y="150" fill="#6ee7b7" font-family="'JetBrains Mono','SF Mono','Fira Code','Cascadia Code',Consolas,monospace" font-size="12" font-weight="700">"https://arifular1f.xyz",</text>
+
+  <text x="54" y="172" fill="#38bdf8" font-family="'JetBrains Mono','SF Mono','Fira Code','Cascadia Code',Consolas,monospace" font-size="12">"mobile"</text>
+  <text x="148" y="172" fill="#64748b" font-family="'JetBrains Mono','SF Mono','Fira Code','Cascadia Code',Consolas,monospace" font-size="12">:</text>
+  <text x="162" y="172" fill="#fde68a" font-family="'JetBrains Mono','SF Mono','Fira Code','Cascadia Code',Consolas,monospace" font-size="12">["iOS / SwiftUI", "Obj-C++", "Android"],</text>
+
+  <text x="54" y="194" fill="#38bdf8" font-family="'JetBrains Mono','SF Mono','Fira Code','Cascadia Code',Consolas,monospace" font-size="12">"security"</text>
+  <text x="148" y="194" fill="#64748b" font-family="'JetBrains Mono','SF Mono','Fira Code','Cascadia Code',Consolas,monospace" font-size="12">:</text>
+  <text x="162" y="194" fill="#c4b5fd" font-family="'JetBrains Mono','SF Mono','Fira Code','Cascadia Code',Consolas,monospace" font-size="12">["AppSec", "Reverse Eng", "Red Team"],</text>
+
+  <text x="54" y="216" fill="#38bdf8" font-family="'JetBrains Mono','SF Mono','Fira Code','Cascadia Code',Consolas,monospace" font-size="12">"systems"</text>
+  <text x="148" y="216" fill="#64748b" font-family="'JetBrains Mono','SF Mono','Fira Code','Cascadia Code',Consolas,monospace" font-size="12">:</text>
+  <text x="162" y="216" fill="#e2e8f0" font-family="'JetBrains Mono','SF Mono','Fira Code','Cascadia Code',Consolas,monospace" font-size="12">["Linux", "Docker", "Private DNS", "CI"],</text>
+
+  <text x="54" y="238" fill="#38bdf8" font-family="'JetBrains Mono','SF Mono','Fira Code','Cascadia Code',Consolas,monospace" font-size="12">"mission"</text>
+  <text x="148" y="238" fill="#64748b" font-family="'JetBrains Mono','SF Mono','Fira Code','Cascadia Code',Consolas,monospace" font-size="12">:</text>
+  <text x="162" y="238" fill="#e2e8f0" font-family="'JetBrains Mono','SF Mono','Fira Code','Cascadia Code',Consolas,monospace" font-size="12">"Building smart digital tools.",</text>
+
+  <text x="54" y="260" fill="#38bdf8" font-family="'JetBrains Mono','SF Mono','Fira Code','Cascadia Code',Consolas,monospace" font-size="12">"tier"</text>
+  <text x="148" y="260" fill="#64748b" font-family="'JetBrains Mono','SF Mono','Fira Code','Cascadia Code',Consolas,monospace" font-size="12">:</text>
+  <text x="162" y="260" fill="#fbbf24" font-family="'JetBrains Mono','SF Mono','Fira Code','Cascadia Code',Consolas,monospace" font-size="12" font-weight="700">"GitHub PRO · Open Source"</text>
+
+  <text x="38" y="282" fill="#475569" font-family="'JetBrains Mono','SF Mono','Fira Code','Cascadia Code',Consolas,monospace" font-size="12">}</text>
+
+  <!-- Right Panel: Core Capabilities Telemetry -->
+  <rect x="542" y="20" width="398" height="286" rx="13" fill="#070d15" stroke="#162230" stroke-width="1"/>
+  <text x="562" y="48" fill="#00ff9d" font-family="'JetBrains Mono','SF Mono','Fira Code','Cascadia Code',Consolas,monospace" font-size="11.5" font-weight="700" letter-spacing="1.6">// CORE FOCUS TELEMETRY</text>
+  <line x1="562" y1="60" x2="908" y2="60" stroke="#162230" stroke-width="1"/>
+  <text x="562" y="86" fill="#f1f5f9" font-family="'SF Pro Display','Segoe UI',-apple-system,BlinkMacSystemFont,Roboto,Helvetica,Arial,sans-serif" font-size="13.5" font-weight="600">iOS &amp; Native UI Engineering</text>
+  <text x="908" y="86" text-anchor="end" fill="#00ff9d" font-family="'JetBrains Mono','SF Mono','Fira Code','Cascadia Code',Consolas,monospace" font-size="11.5" font-weight="700">94%</text>
+  <text x="562" y="102" fill="#64748b" font-family="'JetBrains Mono','SF Mono','Fira Code','Cascadia Code',Consolas,monospace" font-size="10.5">Swift · SwiftUI · Objective-C++ · Liquid Glass</text>
+  <rect x="562" y="110" width="346" height="7" rx="3.5" fill="#111b26"/>
+  <rect x="562" y="110" width="325" height="7" rx="3.5" fill="#00ff9d" opacity="0.92"/>
+  <text x="562" y="142" fill="#f1f5f9" font-family="'SF Pro Display','Segoe UI',-apple-system,BlinkMacSystemFont,Roboto,Helvetica,Arial,sans-serif" font-size="13.5" font-weight="600">Android &amp; APK Research Tooling</text>
+  <text x="908" y="142" text-anchor="end" fill="#38bdf8" font-family="'JetBrains Mono','SF Mono','Fira Code','Cascadia Code',Consolas,monospace" font-size="11.5" font-weight="700">86%</text>
+  <text x="562" y="158" fill="#64748b" font-family="'JetBrains Mono','SF Mono','Fira Code','Cascadia Code',Consolas,monospace" font-size="10.5">Java · Python · Device Companion Systems</text>
+  <rect x="562" y="166" width="346" height="7" rx="3.5" fill="#111b26"/>
+  <rect x="562" y="166" width="297" height="7" rx="3.5" fill="#38bdf8" opacity="0.92"/>
+  <text x="562" y="198" fill="#f1f5f9" font-family="'SF Pro Display','Segoe UI',-apple-system,BlinkMacSystemFont,Roboto,Helvetica,Arial,sans-serif" font-size="13.5" font-weight="600">Cybersecurity &amp; Red Team R&amp;D</text>
+  <text x="908" y="198" text-anchor="end" fill="#a78bfa" font-family="'JetBrains Mono','SF Mono','Fira Code','Cascadia Code',Consolas,monospace" font-size="11.5" font-weight="700">90%</text>
+  <text x="562" y="214" fill="#64748b" font-family="'JetBrains Mono','SF Mono','Fira Code','Cascadia Code',Consolas,monospace" font-size="10.5">AppSec · Reverse Engineering · Pentesting</text>
+  <rect x="562" y="222" width="346" height="7" rx="3.5" fill="#111b26"/>
+  <rect x="562" y="222" width="311" height="7" rx="3.5" fill="#a78bfa" opacity="0.92"/>
+  <text x="562" y="254" fill="#f1f5f9" font-family="'SF Pro Display','Segoe UI',-apple-system,BlinkMacSystemFont,Roboto,Helvetica,Arial,sans-serif" font-size="13.5" font-weight="600">Automation &amp; Cloud CI/CD</text>
+  <text x="908" y="254" text-anchor="end" fill="#fbbf24" font-family="'JetBrains Mono','SF Mono','Fira Code','Cascadia Code',Consolas,monospace" font-size="11.5" font-weight="700">92%</text>
+  <text x="562" y="270" fill="#64748b" font-family="'JetBrains Mono','SF Mono','Fira Code','Cascadia Code',Consolas,monospace" font-size="10.5">GitHub Actions · macOS IPA · Linux &amp; Docker</text>
+  <rect x="562" y="278" width="346" height="7" rx="3.5" fill="#111b26"/>
+  <rect x="562" y="278" width="318" height="7" rx="3.5" fill="#fbbf24" opacity="0.92"/>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="156" height="38" viewBox="0 0 156 38" fill="none" role="img">
+  <title>Repositories</title>
+  <rect x="1" y="1" width="154" height="36" rx="19" fill="#0c141f" stroke="#1e3a5f" stroke-width="1.2"/>
+  <circle cx="20" cy="19" r="4.2" fill="#38bdf8"/>
+  <text x="34" y="23.5" fill="#e2e8f0" font-family="'JetBrains Mono','SF Mono','Fira Code','Cascadia Code',Consolas,monospace" font-size="12.5" font-weight="700" letter-spacing="0.3">Repositories</text>
+</svg>

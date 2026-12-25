@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="326" viewBox="0 0 400 326" fill="none" role="img">
+  <title>Maruf Khan (@arifular1f) — Mobile Hero</title>
+  <defs>
+    <linearGradient id="mbg" x1="0" y1="0" x2="400" y2="326" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#04070b"/>
+      <stop offset="55%" stop-color="#071018"/>
+      <stop offset="100%" stop-color="#051315"/>
+    </linearGradient>
+    <linearGradient id="mborder" x1="0" y1="0" x2="400" y2="326" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00ff9d" stop-opacity="0.6"/>
+      <stop offset="50%" stop-color="#1e293b" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.55"/>
+    </linearGradient>
+    <linearGradient id="mname" x1="0" y1="0" x2="320" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="65%" stop-color="#e2f8ef"/>
+      <stop offset="100%" stop-color="#6ee7b7"/>
+    </linearGradient>
+    <radialGradient id="mglow" cx="50%" cy="20%" r="60%">
+      <stop offset="0%" stop-color="#00ff9d" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#00ff9d" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="mscan" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#00ff9d" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#00ff9d" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#00ff9d" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="mclip"><rect x="1" y="1" width="398" height="324" rx="18"/></clipPath>
+    <style>
+      @keyframes mPulse { 0%,100% { opacity:1; } 50% { opacity:.35; } }
+      @keyframes mScan { 0% { transform:translateY(-35px); } 100% { transform:translateY(340px); } }
+      @keyframes mBlink { 0%,49% { opacity:1; } 50%,100% { opacity:0; } }
+      .mpulse { animation:mPulse 2.2s ease-in-out infinite; }
+      .mscan { animation:mScan 6s linear infinite; }
+      .mblink { animation:mBlink 1.1s steps(1) infinite; }
+    </style>
+  </defs>
+  <g clip-path="url(#mclip)">
+    <rect width="400" height="326" fill="url(#mbg)"/>
+    <rect width="400" height="326" fill="url(#mglow)"/>
+    <rect class="mscan" x="0" y="0" width="400" height="34" fill="url(#mscan)"/>
+  </g>
+  <rect x="1" y="1" width="398" height="324" rx="18" stroke="url(#mborder)" stroke-width="1.4"/>
+  <g stroke="#00ff9d" stroke-width="1.6" stroke-linecap="round" opacity="0.65"><path d="M10 22V10H22"/><path d="M378 10H390V22"/><path d="M10 304V316H22"/><path d="M378 316H390V304"/></g>
+
+  <!-- Top Pills -->
+  <rect x="22" y="22" width="154" height="26" rx="13" fill="#081c17" stroke="#134e3a" stroke-width="1"/>
+  <circle class="mpulse" cx="36" cy="35" r="3.8" fill="#00ff9d"/>
+  <text x="48" y="39" fill="#6ee7b7" font-family="'JetBrains Mono','SF Mono','Fira Code','Cascadia Code',Consolas,monospace" font-size="10.5" font-weight="700">ONLINE // PRO</text>
+
+  <rect x="284" y="22" width="94" height="26" rx="13" fill="#231c0b" stroke="#fbbf24" stroke-width="1"/>
+  <text x="331" y="39" text-anchor="middle" fill="#fde68a" font-family="'JetBrains Mono','SF Mono','Fira Code','Cascadia Code',Consolas,monospace" font-size="10.5" font-weight="700" letter-spacing="0.8">★ PRO</text>
+
+  <!-- Identity -->
+  <text x="24" y="76" fill="#38bdf8" font-family="'JetBrains Mono','SF Mono','Fira Code','Cascadia Code',Consolas,monospace" font-size="10.5" font-weight="600" letter-spacing="1.8">// OPERATOR · SYS.2026</text>
+  <text x="22" y="122" fill="url(#mname)" font-family="'SF Pro Display','Segoe UI',-apple-system,BlinkMacSystemFont,Roboto,Helvetica,Arial,sans-serif" font-size="38" font-weight="800" letter-spacing="-0.6">MARUF KHAN</text>
+
+  <!-- Handle & Domain -->
+  <rect x="24" y="138" width="114" height="26" rx="7" fill="#0d1722" stroke="#1e2d3d"/>
+  <text x="36" y="155" fill="#cbd5e1" font-family="'JetBrains Mono','SF Mono','Fira Code','Cascadia Code',Consolas,monospace" font-size="11.5" font-weight="600">@arifular1f</text>
+
+  <rect x="146" y="138" width="152" height="26" rx="7" fill="#07221b" stroke="#0f6b4b"/>
+  <circle cx="160" cy="151" r="3.2" fill="#00ff9d"/>
+  <text x="171" y="155" fill="#6ee7b7" font-family="'JetBrains Mono','SF Mono','Fira Code','Cascadia Code',Consolas,monospace" font-size="11.5" font-weight="700">arifular1f.xyz</text>
+
+  <!-- Roles -->
+  <text x="24" y="194" fill="#e2e8f0" font-family="'SF Pro Display','Segoe UI',-apple-system,BlinkMacSystemFont,Roboto,Helvetica,Arial,sans-serif" font-size="14.5" font-weight="600">iOS &amp; Android Developer</text>
+  <text x="24" y="216" fill="#94a3b8" font-family="'SF Pro Display','Segoe UI',-apple-system,BlinkMacSystemFont,Roboto,Helvetica,Arial,sans-serif" font-size="13.5" font-weight="500">Cybersecurity Researcher · Red Team</text>
+  <text x="24" y="238" fill="#94a3b8" font-family="'SF Pro Display','Segoe UI',-apple-system,BlinkMacSystemFont,Roboto,Helvetica,Arial,sans-serif" font-size="13.5" font-weight="500">Automation &amp; Open Source Builder</text>
+
+  <!-- Terminal Bar -->
+  <rect x="22" y="260" width="356" height="40" rx="10" fill="#050a10" stroke="#162736"/>
+  <text x="36" y="284" fill="#00ff9d" font-family="'JetBrains Mono','SF Mono','Fira Code','Cascadia Code',Consolas,monospace" font-size="12" font-weight="700">❯</text>
+  <text x="52" y="284" fill="#38bdf8" font-family="'JetBrains Mono','SF Mono','Fira Code','Cascadia Code',Consolas,monospace" font-size="12" font-weight="600">https://arifular1f.xyz</text>
+  <rect class="mblink" x="220" y="272" width="7" height="14" rx="1.5" fill="#00ff9d"/>
+</svg>

@@ -1,0 +1,163 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="316" viewBox="0 0 960 316" fill="none" role="img">
+  <title>Maruf Khan (@arifular1f) — Cyber Obsidian Developer Profile</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="960" y2="316" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#04070b"/>
+      <stop offset="52%" stop-color="#071018"/>
+      <stop offset="100%" stop-color="#051315"/>
+    </linearGradient>
+    <linearGradient id="borderGrad" x1="0" y1="0" x2="960" y2="316" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00ff9d" stop-opacity="0.55"/>
+      <stop offset="45%" stop-color="#1e293b" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.55"/>
+    </linearGradient>
+    <linearGradient id="nameGrad" x1="0" y1="0" x2="460" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="65%" stop-color="#e2f8ef"/>
+      <stop offset="100%" stop-color="#6ee7b7"/>
+    </linearGradient>
+    <linearGradient id="proGrad" x1="0" y1="0" x2="120" y2="30" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1e1b0f"/>
+      <stop offset="50%" stop-color="#2c230d"/>
+      <stop offset="100%" stop-color="#171612"/>
+    </linearGradient>
+    <linearGradient id="proBorder" x1="0" y1="0" x2="120" y2="30" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fbbf24"/>
+      <stop offset="50%" stop-color="#fde68a"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+    <linearGradient id="scanGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#00ff9d" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#00ff9d" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#00ff9d" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="glowEmerald" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00ff9d" stop-opacity="0.22"/>
+      <stop offset="60%" stop-color="#00ff9d" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#00ff9d" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowCyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.18"/>
+      <stop offset="65%" stop-color="#38bdf8" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dotGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#1e3a3a" opacity="0.55"/>
+    </pattern>
+    <clipPath id="cardClip">
+      <rect x="1" y="1" width="958" height="314" rx="20"/>
+    </clipPath>
+    <style>
+      @keyframes pulseDot {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.35; }
+      }
+      @keyframes pulseRing {
+        0% { opacity: 0.7; transform: scale(1); }
+        100% { opacity: 0; transform: scale(2.2); }
+      }
+      @keyframes scanMove {
+        0% { transform: translateY(-40px); }
+        100% { transform: translateY(330px); }
+      }
+      @keyframes blinkCursor {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      @keyframes spinSlow {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+      @keyframes spinRev {
+        from { transform: rotate(360deg); }
+        to { transform: rotate(0deg); }
+      }
+      .dot-live { animation: pulseDot 2.2s ease-in-out infinite; }
+      .ring-live { transform-origin: 54px 41px; animation: pulseRing 2.2s ease-out infinite; }
+      .scan-bar { animation: scanMove 6.5s linear infinite; }
+      .cursor { animation: blinkCursor 1.1s steps(1) infinite; }
+      .hud-spin { transform-origin: 790px 168px; animation: spinSlow 24s linear infinite; }
+      .hud-spin-rev { transform-origin: 790px 168px; animation: spinRev 18s linear infinite; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <rect width="960" height="316" fill="url(#bg)"/>
+    <rect width="960" height="316" fill="url(#dotGrid)" opacity="0.55"/>
+    <ellipse cx="180" cy="40" rx="280" ry="150" fill="url(#glowEmerald)"/>
+    <ellipse cx="810" cy="175" rx="220" ry="170" fill="url(#glowCyan)"/>
+    <ellipse cx="785" cy="165" rx="145" ry="145" fill="url(#glowEmerald)"/>
+
+    <!-- Subtle cyber perspective lines on right -->
+    <g stroke="#0e292d" stroke-width="1" opacity="0.55">
+      <path d="M620 0V316M680 0V316M740 0V316M800 0V316M860 0V316M920 0V316"/>
+      <path d="M600 64H960M600 128H960M600 192H960M600 256H960"/>
+    </g>
+
+    <!-- Animated scanning cyber line -->
+    <rect class="scan-bar" x="0" y="0" width="960" height="38" fill="url(#scanGrad)"/>
+  </g>
+
+  <!-- Main border & HUD corner brackets -->
+  <rect x="1" y="1" width="958" height="314" rx="20" stroke="url(#borderGrad)" stroke-width="1.4"/>
+  <g stroke="#00ff9d" stroke-width="1.6" stroke-linecap="round" opacity="0.65"><path d="M14 28V14H28"/><path d="M932 14H946V28"/><path d="M14 288V302H28"/><path d="M932 302H946V288"/></g>
+
+  <!-- Top status strip -->
+  <rect x="38" y="26" width="280" height="30" rx="15" fill="#081c17" stroke="#134e3a" stroke-width="1"/>
+  <circle class="ring-live" cx="54" cy="41" r="4.5" fill="none" stroke="#00ff9d" stroke-width="1.2"/>
+  <circle class="dot-live" cx="54" cy="41" r="4" fill="#00ff9d"/>
+  <text x="68" y="45" fill="#6ee7b7" font-family="'JetBrains Mono','SF Mono','Fira Code','Cascadia Code',Consolas,monospace" font-size="11.5" font-weight="600" letter-spacing="0.8">ONLINE // SHIPPING SMART TOOLS</text>
+
+  <!-- GitHub PRO holographic badge -->
+  <rect x="788" y="26" width="132" height="30" rx="15" fill="url(#proGrad)" stroke="url(#proBorder)" stroke-width="1.2"/>
+  <path d="M808 34.5l1.9 3.9 4.3.6-3.1 3 .7 4.3-3.8-2-3.8 2 .7-4.3-3.1-3 4.3-.6z" fill="#fbbf24"/>
+  <text x="822" y="45" fill="#fde68a" font-family="'JetBrains Mono','SF Mono','Fira Code','Cascadia Code',Consolas,monospace" font-size="11.5" font-weight="700" letter-spacing="1.1">GITHUB PRO</text>
+
+  <!-- Hero Identity -->
+  <text x="40" y="88" fill="#38bdf8" font-family="'JetBrains Mono','SF Mono','Fira Code','Cascadia Code',Consolas,monospace" font-size="12" font-weight="600" letter-spacing="2.4">// OPERATOR PROFILE · SYS.2026</text>
+  <text x="38" y="144" fill="url(#nameGrad)" font-family="'SF Pro Display','Segoe UI',-apple-system,BlinkMacSystemFont,Roboto,Helvetica,Arial,sans-serif" font-size="52" font-weight="800" letter-spacing="-0.8">MARUF KHAN</text>
+
+  <!-- Handle + Verified Domain Pills -->
+  <rect x="40" y="162" width="132" height="28" rx="8" fill="#0d1722" stroke="#1e2d3d" stroke-width="1"/>
+  <text x="54" y="180" fill="#cbd5e1" font-family="'JetBrains Mono','SF Mono','Fira Code','Cascadia Code',Consolas,monospace" font-size="13" font-weight="600">@arifular1f</text>
+
+  <rect x="182" y="162" width="176" height="28" rx="8" fill="#07221b" stroke="#0f6b4b" stroke-width="1"/>
+  <circle cx="198" cy="176" r="3.5" fill="#00ff9d"/>
+  <text x="210" y="180" fill="#6ee7b7" font-family="'JetBrains Mono','SF Mono','Fira Code','Cascadia Code',Consolas,monospace" font-size="13" font-weight="700">arifular1f.xyz</text>
+
+  <rect x="368" y="162" width="166" height="28" rx="8" fill="#0d1722" stroke="#1e2d3d" stroke-width="1"/>
+  <text x="382" y="180" fill="#94a3b8" font-family="'JetBrains Mono','SF Mono','Fira Code','Cascadia Code',Consolas,monospace" font-size="12" font-weight="600">iOS · Android · Sec</text>
+
+  <!-- Tagline -->
+  <text x="40" y="220" fill="#cbd5e1" font-family="'SF Pro Display','Segoe UI',-apple-system,BlinkMacSystemFont,Roboto,Helvetica,Arial,sans-serif" font-size="16.5" font-weight="500">iOS &amp; Android Developer  ·  Cybersecurity Researcher  ·  Automation</text>
+
+  <!-- Bottom Terminal Command Bar -->
+  <rect x="38" y="242" width="585" height="40" rx="10" fill="#050a10" stroke="#162736" stroke-width="1"/>
+  <text x="54" y="267" fill="#00ff9d" font-family="'JetBrains Mono','SF Mono','Fira Code','Cascadia Code',Consolas,monospace" font-size="13" font-weight="700">❯</text>
+  <text x="72" y="267" fill="#94a3b8" font-family="'JetBrains Mono','SF Mono','Fira Code','Cascadia Code',Consolas,monospace" font-size="12.5">open</text>
+  <text x="110" y="267" fill="#38bdf8" font-family="'JetBrains Mono','SF Mono','Fira Code','Cascadia Code',Consolas,monospace" font-size="12.5" font-weight="600">https://arifular1f.xyz</text>
+  <text x="304" y="267" fill="#475569" font-family="'JetBrains Mono','SF Mono','Fira Code','Cascadia Code',Consolas,monospace" font-size="12.5"># Red Team · Open Source · Mobile</text>
+  <rect class="cursor" x="552" y="254" width="8" height="16" rx="1.5" fill="#00ff9d"/>
+
+  <!-- Right Side Animated Cyber Core HUD Emblem (centered at 790, 168) -->
+  <g>
+    <!-- Outer rotating dashed HUD ring -->
+    <g class="hud-spin">
+      <circle cx="790" cy="168" r="88" stroke="#00ff9d" stroke-width="1.2" stroke-dasharray="14 10 4 10" opacity="0.45"/>
+      <circle cx="790" cy="80" r="3.5" fill="#00ff9d"/>
+      <circle cx="790" cy="256" r="3" fill="#38bdf8"/>
+    </g>
+    <!-- Inner counter-rotating ring -->
+    <g class="hud-spin-rev">
+      <circle cx="790" cy="168" r="68" stroke="#38bdf8" stroke-width="1.4" stroke-dasharray="28 14 8 14" opacity="0.55"/>
+      <circle cx="858" cy="168" r="3" fill="#fbbf24"/>
+    </g>
+    <!-- Static cyber hexagon core -->
+    <polygon points="790,116 835,142 835,194 790,220 745,194 745,142" fill="#07151a" stroke="#00ff9d" stroke-width="1.8" opacity="0.95"/>
+    <polygon points="790,126 826,147 826,189 790,210 754,189 754,147" fill="#040c10" stroke="#1e4940" stroke-width="1"/>
+    <!-- Code + Shield glyph inside hex -->
+    <path d="M776 156l-12 12 12 12M804 156l12 12-12 12M794 151l-8 34" stroke="#00ff9d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Telemetry coordinate micro-labels -->
+    <text x="735" y="282" fill="#475569" font-family="'JetBrains Mono','SF Mono','Fira Code','Cascadia Code',Consolas,monospace" font-size="10" letter-spacing="1.5">NODE // ARIFULAR1F</text>
+  </g>
+</svg>

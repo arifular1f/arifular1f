@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="472" height="186" viewBox="0 0 472 186" fill="none" role="img">
+  <title>Maruf Studio 2.0 — Personal Native iOS Application Architecture</title>
+  <defs>
+    <linearGradient id="cbg" x1="0" y1="0" x2="472" y2="186" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070c12"/>
+      <stop offset="100%" stop-color="#0c1520"/>
+    </linearGradient>
+    <linearGradient id="topAccent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#a78bfa" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#a78bfa" stop-opacity="0.05"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="470" height="184" rx="16" fill="url(#cbg)" stroke="#1b2938" stroke-width="1.2"/>
+  <rect x="20" y="1" width="160" height="2.4" rx="1.2" fill="url(#topAccent)"/>
+
+  <!-- Title + Badge -->
+  <circle cx="30" cy="36" r="4.5" fill="#a78bfa"/>
+  <text x="44" y="41" fill="#f8fafc" font-family="'SF Pro Display','Segoe UI',-apple-system,BlinkMacSystemFont,Roboto,Helvetica,Arial,sans-serif" font-size="20" font-weight="700">Maruf Studio 2.0</text>
+  <rect x="302" y="23" width="148" height="24" rx="12" fill="#1c1330" stroke="#a78bfa" stroke-opacity="0.55" stroke-width="1"/>
+  <text x="375.9" y="38.5" text-anchor="middle" fill="#a78bfa" font-family="'JetBrains Mono','SF Mono','Fira Code','Cascadia Code',Consolas,monospace" font-size="9.5" font-weight="700" letter-spacing="0.6">FLAGSHIP · SWIFTUI</text>
+
+  <!-- Subtitle & Description -->
+  <text x="22" y="68" fill="#a78bfa" font-family="'SF Pro Display','Segoe UI',-apple-system,BlinkMacSystemFont,Roboto,Helvetica,Arial,sans-serif" font-size="13" font-weight="600" opacity="0.92">Personal Native iOS Application Architecture</text>
+  <text x="22" y="96" fill="#94a3b8" font-family="'SF Pro Display','Segoe UI',-apple-system,BlinkMacSystemFont,Roboto,Helvetica,Arial,sans-serif" font-size="13">Custom themes, modular tabs, OAuth account flow,</text>
+  <text x="22" y="116" fill="#94a3b8" font-family="'SF Pro Display','Segoe UI',-apple-system,BlinkMacSystemFont,Roboto,Helvetica,Arial,sans-serif" font-size="13">local media engine &amp; automated unsigned IPA CI.</text>
+
+  <!-- Tags -->
+  <rect x="22" y="142" width="68" height="24" rx="6" fill="#0d1621" stroke="#1e2d3d" stroke-width="1"/>
+  <text x="55.8" y="158" text-anchor="middle" fill="#cbd5e1" font-family="'JetBrains Mono','SF Mono','Fira Code','Cascadia Code',Consolas,monospace" font-size="10.5" font-weight="600">SwiftUI</text>
+  <rect x="97.6" y="142" width="54" height="24" rx="6" fill="#0d1621" stroke="#1e2d3d" stroke-width="1"/>
+  <text x="124.6" y="158" text-anchor="middle" fill="#cbd5e1" font-family="'JetBrains Mono','SF Mono','Fira Code','Cascadia Code',Consolas,monospace" font-size="10.5" font-weight="600">Swift</text>
+  <rect x="159.6" y="142" width="54" height="24" rx="6" fill="#0d1621" stroke="#1e2d3d" stroke-width="1"/>
+  <text x="186.6" y="158" text-anchor="middle" fill="#cbd5e1" font-family="'JetBrains Mono','SF Mono','Fira Code','Cascadia Code',Consolas,monospace" font-size="10.5" font-weight="600">OAuth</text>
+  <rect x="221.6" y="142" width="40" height="24" rx="6" fill="#0d1621" stroke="#1e2d3d" stroke-width="1"/>
+  <text x="241.8" y="158" text-anchor="middle" fill="#cbd5e1" font-family="'JetBrains Mono','SF Mono','Fira Code','Cascadia Code',Consolas,monospace" font-size="10.5" font-weight="600">iOS</text>
+</svg>

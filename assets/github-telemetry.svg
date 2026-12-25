@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="290" viewBox="0 0 960 290" fill="none" role="img">
+  <title>Live GitHub Telemetry for @arifular1f</title>
+  <defs>
+    <clipPath id="langBarClip"><rect x="28" y="196" width="480" height="10" rx="5"/></clipPath>
+    <linearGradient id="sparkFill" x1="0" y1="188" x2="0" y2="256" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00ff9d" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#00ff9d" stop-opacity="0.0"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="1" y="1" width="958" height="288" rx="18" fill="#060b11" stroke="#1b2938" stroke-width="1.2"/>
+  <text x="28" y="38" fill="#f8fafc" font-family="'SF Pro Display','Segoe UI',-apple-system,BlinkMacSystemFont,Roboto,Helvetica,Arial,sans-serif" font-size="17" font-weight="700">Live GitHub Telemetry</text>
+  <rect x="218" y="21" width="94" height="22" rx="11" fill="#07251d" stroke="#00ff9d" stroke-opacity="0.45"/>
+  <text x="265" y="35.5" text-anchor="middle" fill="#6ee7b7" font-family="'JetBrains Mono','SF Mono','Fira Code','Cascadia Code',Consolas,monospace" font-size="9.5" font-weight="700">AUTO-SYNC</text>
+  <text x="932" y="38" text-anchor="end" fill="#64748b" font-family="'JetBrains Mono','SF Mono','Fira Code','Cascadia Code',Consolas,monospace" font-size="11">UPDATED 2026-12-25 · @arifular1f</text>
+  <line x1="28" y1="52" x2="932" y2="52" stroke="#14202e"/>
+
+  <rect x="28" y="66" width="214" height="82" rx="12" fill="#0a121c" stroke="#182636" stroke-width="1"/>
+  <rect x="42" y="66" width="44" height="2.4" rx="1.2" fill="#00ff9d"/>
+  <text x="44" y="92" fill="#64748b" font-family="'JetBrains Mono','SF Mono','Fira Code','Cascadia Code',Consolas,monospace" font-size="10.5" font-weight="600" letter-spacing="1">PUBLIC REPOS</text>
+  <text x="44" y="130" fill="#f8fafc" font-family="'SF Pro Display','Segoe UI',-apple-system,BlinkMacSystemFont,Roboto,Helvetica,Arial,sans-serif" font-size="30" font-weight="800">3</text>
+  <rect x="256" y="66" width="214" height="82" rx="12" fill="#0a121c" stroke="#182636" stroke-width="1"/>
+  <rect x="270" y="66" width="44" height="2.4" rx="1.2" fill="#38bdf8"/>
+  <text x="272" y="92" fill="#64748b" font-family="'JetBrains Mono','SF Mono','Fira Code','Cascadia Code',Consolas,monospace" font-size="10.5" font-weight="600" letter-spacing="1">CONTRIBUTIONS (12M)</text>
+  <text x="272" y="130" fill="#f8fafc" font-family="'SF Pro Display','Segoe UI',-apple-system,BlinkMacSystemFont,Roboto,Helvetica,Arial,sans-serif" font-size="30" font-weight="800">16</text>
+  <rect x="484" y="66" width="214" height="82" rx="12" fill="#0a121c" stroke="#182636" stroke-width="1"/>
+  <rect x="498" y="66" width="44" height="2.4" rx="1.2" fill="#a78bfa"/>
+  <text x="500" y="92" fill="#64748b" font-family="'JetBrains Mono','SF Mono','Fira Code','Cascadia Code',Consolas,monospace" font-size="10.5" font-weight="600" letter-spacing="1">COMMITS SHIPPED</text>
+  <text x="500" y="130" fill="#f8fafc" font-family="'SF Pro Display','Segoe UI',-apple-system,BlinkMacSystemFont,Roboto,Helvetica,Arial,sans-serif" font-size="30" font-weight="800">12</text>
+  <rect x="712" y="66" width="214" height="82" rx="12" fill="#0a121c" stroke="#182636" stroke-width="1"/>
+  <rect x="726" y="66" width="44" height="2.4" rx="1.2" fill="#fbbf24"/>
+  <text x="728" y="92" fill="#64748b" font-family="'JetBrains Mono','SF Mono','Fira Code','Cascadia Code',Consolas,monospace" font-size="10.5" font-weight="600" letter-spacing="1">ACTIVE SINCE</text>
+  <text x="728" y="130" fill="#f8fafc" font-family="'SF Pro Display','Segoe UI',-apple-system,BlinkMacSystemFont,Roboto,Helvetica,Arial,sans-serif" font-size="30" font-weight="800">2026-09</text>
+
+  <!-- Language Composition -->
+  <text x="28" y="182" fill="#94a3b8" font-family="'JetBrains Mono','SF Mono','Fira Code','Cascadia Code',Consolas,monospace" font-size="11" font-weight="700" letter-spacing="1.2">LANGUAGE DISTRIBUTION (PUBLIC REPOS)</text>
+  <rect x="28" y="196" width="480" height="10" rx="5" fill="#111b26"/>
+  <g clip-path="url(#langBarClip)">
+  <rect x="28.0" y="196" width="422.5" height="10" fill="#6866fb"/>
+  <rect x="450.5" y="196" width="40.1" height="10" fill="#3572A5"/>
+  <rect x="490.6" y="196" width="8.0" height="10" fill="#b07219"/>
+  <rect x="498.6" y="196" width="8.0" height="10" fill="#438eff"/>
+  <rect x="506.6" y="196" width="6.0" height="10" fill="#e34c26"/>
+  </g>
+  <circle cx="33" cy="226" r="4" fill="#6866fb"/>
+  <text x="42" y="230" fill="#cbd5e1" font-family="'JetBrains Mono','SF Mono','Fira Code','Cascadia Code',Consolas,monospace" font-size="11">Objective-C++ 87.5%</text>
+  <circle cx="192.2" cy="226" r="4" fill="#3572A5"/>
+  <text x="201.2" y="230" fill="#cbd5e1" font-family="'JetBrains Mono','SF Mono','Fira Code','Cascadia Code',Consolas,monospace" font-size="11">Python 8.3%</text>
+  <circle cx="297.0" cy="226" r="4" fill="#b07219"/>
+  <text x="306.0" y="230" fill="#cbd5e1" font-family="'JetBrains Mono','SF Mono','Fira Code','Cascadia Code',Consolas,monospace" font-size="11">Java 1.6%</text>
+  <circle cx="388.2" cy="226" r="4" fill="#438eff"/>
+  <text x="397.2" y="230" fill="#cbd5e1" font-family="'JetBrains Mono','SF Mono','Fira Code','Cascadia Code',Consolas,monospace" font-size="11">Objective-C 1.6%</text>
+  <circle cx="33" cy="248" r="4" fill="#e34c26"/>
+  <text x="42" y="252" fill="#cbd5e1" font-family="'JetBrains Mono','SF Mono','Fira Code','Cascadia Code',Consolas,monospace" font-size="11">HTML 0.4%</text>
+
+  <!-- Activity Pulse Sparkline -->
+  <rect x="532" y="164" width="400" height="104" rx="12" fill="#0a121c" stroke="#182636"/>
+  <text x="546" y="183" fill="#94a3b8" font-family="'JetBrains Mono','SF Mono','Fira Code','Cascadia Code',Consolas,monospace" font-size="10.5" font-weight="700" letter-spacing="1.1">CONTRIBUTION PULSE (RECENT WEEKS)</text>
+  <g stroke="#1e2d3d" stroke-width="1" stroke-dasharray="3 4" opacity="0.65">
+    <line x1="546" y1="205" x2="922" y2="205"/>
+    <line x1="546" y1="230" x2="922" y2="230"/>
+    <line x1="546" y1="255" x2="922" y2="255"/>
+  </g>
+  <path d="M 546.0 252.0 L 571.1 252.0 L 596.1 248.0 L 621.2 252.0 L 646.3 252.0 L 671.3 252.0 L 696.4 252.0 L 721.5 252.0 L 746.5 192.0 L 771.6 252.0 L 796.7 252.0 L 821.7 252.0 L 846.8 252.0 L 871.9 252.0 L 896.9 252.0 L 922.0 252.0 L 922.0 256.0 L 546.0 256.0 Z" fill="url(#sparkFill)"/>
+  <path d="M 546.0 252.0 L 571.1 252.0 L 596.1 248.0 L 621.2 252.0 L 646.3 252.0 L 671.3 252.0 L 696.4 252.0 L 721.5 252.0 L 746.5 192.0 L 771.6 252.0 L 796.7 252.0 L 821.7 252.0 L 846.8 252.0 L 871.9 252.0 L 896.9 252.0 L 922.0 252.0" stroke="#00ff9d" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <circle cx="922.0" cy="252.0" r="8" fill="#00ff9d" opacity="0.22"/>
+  <circle cx="922.0" cy="252.0" r="4" fill="#00ff9d"/>
+</svg>

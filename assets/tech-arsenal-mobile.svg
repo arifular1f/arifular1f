@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="474" viewBox="0 0 400 474" fill="none" role="img">
+  <title>Maruf Khan — Technical Arsenal Mobile</title>
+  <rect x="1" y="1" width="398" height="472" rx="18" fill="#060b11" stroke="#1b2938" stroke-width="1.2"/>
+  <text x="20" y="34" fill="#f8fafc" font-family="'SF Pro Display','Segoe UI',-apple-system,BlinkMacSystemFont,Roboto,Helvetica,Arial,sans-serif" font-size="16" font-weight="700">Technical Arsenal</text>
+  <line x1="20" y1="46" x2="380" y2="46" stroke="#14202e"/>
+  <rect x="20" y="56" width="3" height="14" rx="1.5" fill="#00ff9d"/>
+  <text x="30" y="67" fill="#00ff9d" font-family="'JetBrains Mono','SF Mono','Fira Code','Cascadia Code',Consolas,monospace" font-size="10.5" font-weight="700" letter-spacing="1.2">MOBILE &amp; NATIVE</text>
+  <rect x="20" y="80" width="72" height="28" rx="8" fill="#0b131e" stroke="#1b2a3a"/>
+  <circle cx="32" cy="94" r="3.4" fill="#f05138"/>
+  <text x="42" y="98" fill="#e2e8f0" font-family="'SF Pro Display','Segoe UI',-apple-system,BlinkMacSystemFont,Roboto,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="600">Swift</text>
+  <rect x="100" y="80" width="80" height="28" rx="8" fill="#0b131e" stroke="#1b2a3a"/>
+  <circle cx="112" cy="94" r="3.4" fill="#38bdf8"/>
+  <text x="122" y="98" fill="#e2e8f0" font-family="'SF Pro Display','Segoe UI',-apple-system,BlinkMacSystemFont,Roboto,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="600">SwiftUI</text>
+  <rect x="188" y="80" width="123" height="28" rx="8" fill="#0b131e" stroke="#1b2a3a"/>
+  <circle cx="200" cy="94" r="3.4" fill="#6866fb"/>
+  <text x="210" y="98" fill="#e2e8f0" font-family="'SF Pro Display','Segoe UI',-apple-system,BlinkMacSystemFont,Roboto,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="600">Objective-C++</text>
+  <rect x="20" y="116" width="130" height="28" rx="8" fill="#0b131e" stroke="#1b2a3a"/>
+  <circle cx="32" cy="130" r="3.4" fill="#e2e8f0"/>
+  <text x="42" y="134" fill="#e2e8f0" font-family="'SF Pro Display','Segoe UI',-apple-system,BlinkMacSystemFont,Roboto,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="600">iOS / Rootless</text>
+  <rect x="158" y="116" width="80" height="28" rx="8" fill="#0b131e" stroke="#1b2a3a"/>
+  <circle cx="170" cy="130" r="3.4" fill="#3ddc84"/>
+  <text x="180" y="134" fill="#e2e8f0" font-family="'SF Pro Display','Segoe UI',-apple-system,BlinkMacSystemFont,Roboto,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="600">Android</text>
+  <rect x="246" y="116" width="72" height="28" rx="8" fill="#0b131e" stroke="#1b2a3a"/>
+  <circle cx="258" cy="130" r="3.4" fill="#f59e0b"/>
+  <text x="268" y="134" fill="#e2e8f0" font-family="'SF Pro Display','Segoe UI',-apple-system,BlinkMacSystemFont,Roboto,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="600">Java</text>
+  <rect x="20" y="152" width="130" height="28" rx="8" fill="#0b131e" stroke="#1b2a3a"/>
+  <circle cx="32" cy="166" r="3.4" fill="#38bdf8"/>
+  <text x="42" y="170" fill="#e2e8f0" font-family="'SF Pro Display','Segoe UI',-apple-system,BlinkMacSystemFont,Roboto,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="600">Dart / Flutter</text>
+  <rect x="20" y="190" width="3" height="14" rx="1.5" fill="#a78bfa"/>
+  <text x="30" y="201" fill="#a78bfa" font-family="'JetBrains Mono','SF Mono','Fira Code','Cascadia Code',Consolas,monospace" font-size="10.5" font-weight="700" letter-spacing="1.2">SECURITY &amp; R&amp;D</text>
+  <rect x="20" y="214" width="123" height="28" rx="8" fill="#0b131e" stroke="#1b2a3a"/>
+  <circle cx="32" cy="228" r="3.4" fill="#00ff9d"/>
+  <text x="42" y="232" fill="#e2e8f0" font-family="'SF Pro Display','Segoe UI',-apple-system,BlinkMacSystemFont,Roboto,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="600">Cybersecurity</text>
+  <rect x="151" y="214" width="166" height="28" rx="8" fill="#0b131e" stroke="#1b2a3a"/>
+  <circle cx="163" cy="228" r="3.4" fill="#c084fc"/>
+  <text x="173" y="232" fill="#e2e8f0" font-family="'SF Pro Display','Segoe UI',-apple-system,BlinkMacSystemFont,Roboto,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="600">Penetration Testing</text>
+  <rect x="20" y="250" width="166" height="28" rx="8" fill="#0b131e" stroke="#1b2a3a"/>
+  <circle cx="32" cy="264" r="3.4" fill="#f472b6"/>
+  <text x="42" y="268" fill="#e2e8f0" font-family="'SF Pro Display','Segoe UI',-apple-system,BlinkMacSystemFont,Roboto,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="600">Reverse Engineering</text>
+  <rect x="194" y="250" width="116" height="28" rx="8" fill="#0b131e" stroke="#1b2a3a"/>
+  <circle cx="206" cy="264" r="3.4" fill="#fb7185"/>
+  <text x="216" y="268" fill="#e2e8f0" font-family="'SF Pro Display','Segoe UI',-apple-system,BlinkMacSystemFont,Roboto,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="600">Red Team Ops</text>
+  <rect x="20" y="286" width="109" height="28" rx="8" fill="#0b131e" stroke="#1b2a3a"/>
+  <circle cx="32" cy="300" r="3.4" fill="#38bdf8"/>
+  <text x="42" y="304" fill="#e2e8f0" font-family="'SF Pro Display','Segoe UI',-apple-system,BlinkMacSystemFont,Roboto,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="600">Private DNS</text>
+  <rect x="137" y="286" width="73" height="28" rx="8" fill="#0b131e" stroke="#1b2a3a"/>
+  <circle cx="149" cy="300" r="3.4" fill="#34d399"/>
+  <text x="159" y="304" fill="#e2e8f0" font-family="'SF Pro Display','Segoe UI',-apple-system,BlinkMacSystemFont,Roboto,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="600">AppSec</text>
+  <rect x="20" y="324" width="3" height="14" rx="1.5" fill="#38bdf8"/>
+  <text x="30" y="335" fill="#38bdf8" font-family="'JetBrains Mono','SF Mono','Fira Code','Cascadia Code',Consolas,monospace" font-size="10.5" font-weight="700" letter-spacing="1.2">ENGINEERING &amp; INFRA</text>
+  <rect x="20" y="348" width="73" height="28" rx="8" fill="#0b131e" stroke="#1b2a3a"/>
+  <circle cx="32" cy="362" r="3.4" fill="#fbbf24"/>
+  <text x="42" y="366" fill="#e2e8f0" font-family="'SF Pro Display','Segoe UI',-apple-system,BlinkMacSystemFont,Roboto,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="600">Python</text>
+  <rect x="101" y="348" width="102" height="28" rx="8" fill="#0b131e" stroke="#1b2a3a"/>
+  <circle cx="113" cy="362" r="3.4" fill="#facc15"/>
+  <text x="123" y="366" fill="#e2e8f0" font-family="'SF Pro Display','Segoe UI',-apple-system,BlinkMacSystemFont,Roboto,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="600">JavaScript</text>
+  <rect x="211" y="348" width="80" height="28" rx="8" fill="#0b131e" stroke="#1b2a3a"/>
+  <circle cx="223" cy="362" r="3.4" fill="#4ade80"/>
+  <text x="233" y="366" fill="#e2e8f0" font-family="'SF Pro Display','Segoe UI',-apple-system,BlinkMacSystemFont,Roboto,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="600">Node.js</text>
+  <rect x="20" y="384" width="116" height="28" rx="8" fill="#0b131e" stroke="#1b2a3a"/>
+  <circle cx="32" cy="398" r="3.4" fill="#86efac"/>
+  <text x="42" y="402" fill="#e2e8f0" font-family="'SF Pro Display','Segoe UI',-apple-system,BlinkMacSystemFont,Roboto,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="600">Shell / Bash</text>
+  <rect x="144" y="384" width="72" height="28" rx="8" fill="#0b131e" stroke="#1b2a3a"/>
+  <circle cx="156" cy="398" r="3.4" fill="#e2e8f0"/>
+  <text x="166" y="402" fill="#e2e8f0" font-family="'SF Pro Display','Segoe UI',-apple-system,BlinkMacSystemFont,Roboto,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="600">Linux</text>
+  <rect x="224" y="384" width="73" height="28" rx="8" fill="#0b131e" stroke="#1b2a3a"/>
+  <circle cx="236" cy="398" r="3.4" fill="#38bdf8"/>
+  <text x="246" y="402" fill="#e2e8f0" font-family="'SF Pro Display','Segoe UI',-apple-system,BlinkMacSystemFont,Roboto,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="600">Docker</text>
+  <rect x="20" y="420" width="130" height="28" rx="8" fill="#0b131e" stroke="#1b2a3a"/>
+  <circle cx="32" cy="434" r="3.4" fill="#60a5fa"/>
+  <text x="42" y="438" fill="#e2e8f0" font-family="'SF Pro Display','Segoe UI',-apple-system,BlinkMacSystemFont,Roboto,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="600">GitHub Actions</text>
+  <rect x="158" y="420" width="72" height="28" rx="8" fill="#0b131e" stroke="#1b2a3a"/>
+  <circle cx="170" cy="434" r="3.4" fill="#fb923c"/>
+  <text x="180" y="438" fill="#e2e8f0" font-family="'SF Pro Display','Segoe UI',-apple-system,BlinkMacSystemFont,Roboto,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="600">Git</text>
+</svg>

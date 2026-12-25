@@ -1,79 +1,98 @@
-<picture>
-  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/arifular1f/arifular1f/main/assets/profile-card-mobile.svg">
-  <img src="https://raw.githubusercontent.com/arifular1f/arifular1f/main/assets/profile-card.svg" alt="Maruf Khan (@arifular1f) — Developer Portfolio. iOS Developer, Cybersecurity Researcher, Red Team Operator and Software Engineer. Technical expertise and five project highlights; text details below.">
-</picture>
+<div align="center">
 
+<!-- HERO BANNER (DESKTOP & MOBILE RESPONSIVE) -->
+<a href="https://arifular1f.xyz" target="_blank" rel="noopener noreferrer">
+  <picture>
+    <source media="(max-width: 600px)" srcset="./assets/hero-banner-mobile.svg">
+    <img src="./assets/hero-banner.svg" alt="Maruf Khan (@arifular1f) — iOS & Android Developer, Cybersecurity Researcher & Automation Builder" width="100%">
+  </picture>
+</a>
+
+<br/>
+
+<!-- CLICKABLE QUICK-ACTION NAVIGATION -->
 <p align="center">
-  <a href="https://github.com/arifular1f">GitHub Portfolio</a>
-  ·
-  <a href="https://github.com/arifular1f?tab=repositories">Open Source Projects</a>
+  <a href="https://arifular1f.xyz"><img src="./assets/nav-website.svg" alt="arifular1f.xyz" height="36"></a>&nbsp;
+  <a href="https://github.com/arifular1f?tab=repositories"><img src="./assets/nav-repos.svg" alt="Repositories" height="36"></a>&nbsp;
+  <a href="https://github.com/arifular1f/MarufYT"><img src="./assets/nav-marufyt.svg" alt="MarufYT iOS" height="36"></a>&nbsp;
+  <a href="https://github.com/arifular1f/MarufYT-Android"><img src="./assets/nav-android.svg" alt="MarufYT Android" height="36"></a>
 </p>
 
+<!-- TERMINAL PROFILE & CORE TELEMETRY -->
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/terminal-hud-mobile.svg">
+  <img src="./assets/terminal-hud.svg" alt="Operator Terminal Profile & Core Focus Telemetry" width="100%">
+</picture>
+
+<br/>
+
+<!-- FEATURED PROJECTS BENTO SHOWCASE (2-col on desktop, auto-stacks full-width on mobile) -->
+<p align="center">
+  <a href="https://github.com/arifular1f/MarufYT"><img src="./assets/card-marufyt.svg" alt="MarufYT — iOS Rootless Enhancement" width="436"></a>
+  <a href="https://github.com/arifular1f/MarufYT-Android"><img src="./assets/card-marufyt-android.svg" alt="MarufYT-Android — Android Companion & APK Research" width="436"></a>
+  <a href="https://arifular1f.xyz"><img src="./assets/card-maruf-studio.svg" alt="Maruf Studio 2.0 — Personal SwiftUI iOS App" width="436"></a>
+  <a href="https://arifular1f.xyz"><img src="./assets/card-ipa-builder.svg" alt="iOS IPA Builder — Automated Cloud macOS Build Pipeline" width="436"></a>
+</p>
+
+<a href="https://arifular1f.xyz">
+  <picture>
+    <source media="(max-width: 600px)" srcset="./assets/card-rd-lab-mobile.svg">
+    <img src="./assets/card-rd-lab.svg" alt="Ongoing R&D Lab — Private DNS, Android Management & Security Research" width="100%">
+  </picture>
+</a>
+
+<br/>
+
+<!-- TECHNICAL ARSENAL MATRIX -->
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/tech-arsenal-mobile.svg">
+  <img src="./assets/tech-arsenal.svg" alt="Technical Arsenal & Stack" width="100%">
+</picture>
+
+<br/>
+
+<!-- LIVE AUTO-SYNCED GITHUB TELEMETRY -->
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/github-telemetry-mobile.svg">
+  <img src="./assets/github-telemetry.svg" alt="Live GitHub Telemetry & Language Distribution" width="100%">
+</picture>
+
+<br/>
+
+<!-- ANIMATED CYBER-EMERALD CONTRIBUTION SNAKE -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arifular1f/arifular1f/output/github-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/arifular1f/arifular1f/output/github-snake-light.svg">
+  <img src="https://raw.githubusercontent.com/arifular1f/arifular1f/output/github-snake-dark.svg" alt="Contribution Graph Snake Animation" width="100%">
+</picture>
+
+<br/>
+
+<!-- CYBER FOOTER -->
+<a href="https://arifular1f.xyz">
+  <picture>
+    <source media="(max-width: 600px)" srcset="./assets/footer-banner-mobile.svg">
+    <img src="./assets/footer-banner.svg" alt="Built by Maruf Khan — arifular1f.xyz" width="100%">
+  </picture>
+</a>
+
+</div>
+
 <details>
-<summary>Read profile details, project notes and public activity</summary>
+<summary><b>View plain-text portfolio &amp; project specifications</b></summary>
 
-## About Me
+### About Maruf Khan (`@arifular1f`)
 
-iOS Developer | Cybersecurity Researcher | Red Team Operator | Software Engineer
+- **Website:** [https://arifular1f.xyz](https://arifular1f.xyz)
+- **Focus:** iOS & Android Developer | Cybersecurity Researcher | Red Team Operator | Automation & Open Source Projects
+- **Core Stack:** Swift, SwiftUI, Objective-C++, Python, Java, JavaScript, Node.js, Shell, Linux, Docker, GitHub Actions
 
-I'm **Maruf Khan**, known on GitHub as **@arifular1f**. I build iOS applications and developer tools with Swift, SwiftUI, Python, JavaScript and Node.js. My wider technical focus includes Linux server administration, Docker and virtualization, application reverse engineering, penetration testing and red team operations.
+### Featured Work
 
-## Technical Expertise
-
-![iOS Development](https://img.shields.io/static/v1?label=&message=iOS%20Development&color=28313e&style=flat&logo=apple&logoColor=white)
-![Swift](https://img.shields.io/static/v1?label=&message=Swift&color=a4422c&style=flat&logo=swift&logoColor=white)
-![SwiftUI](https://img.shields.io/static/v1?label=&message=SwiftUI&color=185780&style=flat&logo=swift&logoColor=white)
-![Cybersecurity](https://img.shields.io/static/v1?label=&message=Cybersecurity&color=15563d&style=flat&logoColor=white)
-![Penetration Testing](https://img.shields.io/static/v1?label=&message=Penetration%20Testing&color=58376b&style=flat&logoColor=white)
-![Python](https://img.shields.io/static/v1?label=&message=Python&color=254c72&style=flat&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/static/v1?label=&message=JavaScript&color=64531c&style=flat&logo=javascript&logoColor=white)
-![Node.js](https://img.shields.io/static/v1?label=&message=Node.js&color=2b5734&style=flat&logo=nodedotjs&logoColor=white)
-![Linux](https://img.shields.io/static/v1?label=&message=Linux&color=45443a&style=flat&logo=linux&logoColor=white)
-![Docker](https://img.shields.io/static/v1?label=&message=Docker&color=165a78&style=flat&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/static/v1?label=&message=GitHub%20Actions&color=294f86&style=flat&logo=githubactions&logoColor=white)
-
-## Featured Projects
-
-### Maruf Studio 2.0 — Personal iOS Application
-
-An independently developed SwiftUI application with a customizable interface, navigation, themes, account architecture and local-media management.
-
-- Native SwiftUI screens and reusable interface components.
-- Google Sign-In architecture prepared for real OAuth configuration.
-- Customizable tabs, discovery preferences and playback settings.
-- Native Simulator tests and an automated unsigned IPA build.
-
-### iOS IPA Builder — Automated iOS Build System
-
-A Windows-friendly development workflow that uses GitHub-hosted macOS builds to compile an iOS application and package an unsigned IPA.
-
-- XcodeGen project generation and installed toolchain detection.
-- Build logs, artifact upload and automated artifact download.
-- IPA structure, application metadata and SHA-256 verification.
-- VS Code tasks and a lightweight browser interface prototype.
-
-### Private DNS Infrastructure
-
-Ongoing research and development in DNS infrastructure and administration.
-
-### Android Device Management Tools
-
-Ongoing research and development in Android device management.
-
-### Security Research Projects
-
-Ongoing research into application security, reverse engineering, penetration testing and red team methodologies.
-
-The infrastructure, Android and security entries are ongoing R&D overviews. Implementation details, source files and operational configuration are not published in this profile.
-
-## Public GitHub Activity
-
-![Public GitHub profile statistics for arifular1f](https://raw.githubusercontent.com/arifular1f/arifular1f/main/assets/github-stats.svg)
-
-The statistics card refreshes weekly from public profile data and includes its update date. View my [contribution activity](https://github.com/arifular1f?tab=overview) and [public repositories](https://github.com/arifular1f?tab=repositories).
-
-## Connect
-
-[GitHub — @arifular1f](https://github.com/arifular1f)
+- **[MarufYT](https://github.com/arifular1f/MarufYT)** — Rootless YouTube enhancement for iOS featuring ad blocking, SponsorBlock, downloads, background playback, and a native Liquid Glass design.
+- **[MarufYT-Android](https://github.com/arifular1f/MarufYT-Android)** — Android settings companion and APK research tooling (source-available developer preview).
+- **Maruf Studio 2.0** — Independently developed SwiftUI iOS application with customizable themes, modular navigation, OAuth account architecture, local-media management, and automated unsigned IPA builds.
+- **iOS IPA Builder** — Windows-friendly GitHub-hosted macOS CI workflow using XcodeGen to build and SHA-256 verify unsigned IPA artifacts.
+- **Ongoing R&D** — Private DNS infrastructure, Android device management tooling, application reverse engineering, penetration testing, and red team research.
 
 </details>
