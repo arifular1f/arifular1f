@@ -22,11 +22,11 @@
   <rect x="256" y="66" width="214" height="82" rx="12" fill="#0a121c" stroke="#182636" stroke-width="1"/>
   <rect x="270" y="66" width="44" height="2.4" rx="1.2" fill="#38bdf8"/>
   <text x="272" y="92" fill="#64748b" font-family="'JetBrains Mono','SF Mono','Fira Code','Cascadia Code',Consolas,monospace" font-size="10.5" font-weight="600" letter-spacing="1">CONTRIBUTIONS (12M)</text>
-  <text x="272" y="130" fill="#f8fafc" font-family="'SF Pro Display','Segoe UI',-apple-system,BlinkMacSystemFont,Roboto,Helvetica,Arial,sans-serif" font-size="30" font-weight="800">16</text>
+  <text x="272" y="130" fill="#f8fafc" font-family="'SF Pro Display','Segoe UI',-apple-system,BlinkMacSystemFont,Roboto,Helvetica,Arial,sans-serif" font-size="30" font-weight="800">17</text>
   <rect x="484" y="66" width="214" height="82" rx="12" fill="#0a121c" stroke="#182636" stroke-width="1"/>
   <rect x="498" y="66" width="44" height="2.4" rx="1.2" fill="#a78bfa"/>
   <text x="500" y="92" fill="#64748b" font-family="'JetBrains Mono','SF Mono','Fira Code','Cascadia Code',Consolas,monospace" font-size="10.5" font-weight="600" letter-spacing="1">COMMITS SHIPPED</text>
-  <text x="500" y="130" fill="#f8fafc" font-family="'SF Pro Display','Segoe UI',-apple-system,BlinkMacSystemFont,Roboto,Helvetica,Arial,sans-serif" font-size="30" font-weight="800">12</text>
+  <text x="500" y="130" fill="#f8fafc" font-family="'SF Pro Display','Segoe UI',-apple-system,BlinkMacSystemFont,Roboto,Helvetica,Arial,sans-serif" font-size="30" font-weight="800">13</text>
   <rect x="712" y="66" width="214" height="82" rx="12" fill="#0a121c" stroke="#182636" stroke-width="1"/>
   <rect x="726" y="66" width="44" height="2.4" rx="1.2" fill="#fbbf24"/>
   <text x="728" y="92" fill="#64748b" font-family="'JetBrains Mono','SF Mono','Fira Code','Cascadia Code',Consolas,monospace" font-size="10.5" font-weight="600" letter-spacing="1">ACTIVE SINCE</text>
@@ -61,8 +61,8 @@
     <line x1="546" y1="230" x2="922" y2="230"/>
     <line x1="546" y1="255" x2="922" y2="255"/>
   </g>
-  <path d="M 546.0 252.0 L 571.1 252.0 L 596.1 248.0 L 621.2 252.0 L 646.3 252.0 L 671.3 252.0 L 696.4 252.0 L 721.5 252.0 L 746.5 192.0 L 771.6 252.0 L 796.7 252.0 L 821.7 252.0 L 846.8 252.0 L 871.9 252.0 L 896.9 252.0 L 922.0 252.0 L 922.0 256.0 L 546.0 256.0 Z" fill="url(#sparkFill)"/>
-  <path d="M 546.0 252.0 L 571.1 252.0 L 596.1 248.0 L 621.2 252.0 L 646.3 252.0 L 671.3 252.0 L 696.4 252.0 L 721.5 252.0 L 746.5 192.0 L 771.6 252.0 L 796.7 252.0 L 821.7 252.0 L 846.8 252.0 L 871.9 252.0 L 896.9 252.0 L 922.0 252.0" stroke="#00ff9d" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-  <circle cx="922.0" cy="252.0" r="8" fill="#00ff9d" opacity="0.22"/>
-  <circle cx="922.0" cy="252.0" r="4" fill="#00ff9d"/>
+  <path d="M 546.0 252.0 L 571.1 252.0 L 596.1 248.0 L 621.2 252.0 L 646.3 252.0 L 671.3 252.0 L 696.4 252.0 L 721.5 252.0 L 746.5 192.0 L 771.6 252.0 L 796.7 252.0 L 821.7 252.0 L 846.8 252.0 L 871.9 252.0 L 896.9 252.0 L 922.0 248.0 L 922.0 256.0 L 546.0 256.0 Z" fill="url(#sparkFill)"/>
+  <path d="M 546.0 252.0 L 571.1 252.0 L 596.1 248.0 L 621.2 252.0 L 646.3 252.0 L 671.3 252.0 L 696.4 252.0 L 721.5 252.0 L 746.5 192.0 L 771.6 252.0 L 796.7 252.0 L 821.7 252.0 L 846.8 252.0 L 871.9 252.0 L 896.9 252.0 L 922.0 248.0" stroke="#00ff9d" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <circle cx="922.0" cy="248.0" r="8" fill="#00ff9d" opacity="0.22"/>
+  <circle cx="922.0" cy="248.0" r="4" fill="#00ff9d"/>
 </svg>

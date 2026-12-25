@@ -18,11 +18,11 @@
   <rect x="206" y="62" width="174" height="68" rx="11" fill="#0a121c" stroke="#182636"/>
   <rect x="218" y="62" width="36" height="2.2" rx="1.1" fill="#38bdf8"/>
   <text x="220" y="86" fill="#64748b" font-family="'JetBrains Mono','SF Mono','Fira Code','Cascadia Code',Consolas,monospace" font-size="9.5" font-weight="600">CONTRIBUTIONS</text>
-  <text x="220" y="115" fill="#f8fafc" font-family="'SF Pro Display','Segoe UI',-apple-system,BlinkMacSystemFont,Roboto,Helvetica,Arial,sans-serif" font-size="24" font-weight="800">16</text>
+  <text x="220" y="115" fill="#f8fafc" font-family="'SF Pro Display','Segoe UI',-apple-system,BlinkMacSystemFont,Roboto,Helvetica,Arial,sans-serif" font-size="24" font-weight="800">17</text>
   <rect x="20" y="142" width="174" height="68" rx="11" fill="#0a121c" stroke="#182636"/>
   <rect x="32" y="142" width="36" height="2.2" rx="1.1" fill="#a78bfa"/>
   <text x="34" y="166" fill="#64748b" font-family="'JetBrains Mono','SF Mono','Fira Code','Cascadia Code',Consolas,monospace" font-size="9.5" font-weight="600">COMMITS</text>
-  <text x="34" y="195" fill="#f8fafc" font-family="'SF Pro Display','Segoe UI',-apple-system,BlinkMacSystemFont,Roboto,Helvetica,Arial,sans-serif" font-size="24" font-weight="800">12</text>
+  <text x="34" y="195" fill="#f8fafc" font-family="'SF Pro Display','Segoe UI',-apple-system,BlinkMacSystemFont,Roboto,Helvetica,Arial,sans-serif" font-size="24" font-weight="800">13</text>
   <rect x="206" y="142" width="174" height="68" rx="11" fill="#0a121c" stroke="#182636"/>
   <rect x="218" y="142" width="36" height="2.2" rx="1.1" fill="#fbbf24"/>
   <text x="220" y="166" fill="#64748b" font-family="'JetBrains Mono','SF Mono','Fira Code','Cascadia Code',Consolas,monospace" font-size="9.5" font-weight="600">ACTIVE SINCE</text>
@@ -43,7 +43,7 @@
   <text x="34" y="300" fill="#cbd5e1" font-family="'JetBrains Mono','SF Mono','Fira Code','Cascadia Code',Consolas,monospace" font-size="10.5">Java 1.6%</text>
   <circle cx="211" cy="296" r="3.8" fill="#438eff"/>
   <text x="220" y="300" fill="#cbd5e1" font-family="'JetBrains Mono','SF Mono','Fira Code','Cascadia Code',Consolas,monospace" font-size="10.5">Objective-C 1.6%</text>
-  <path d="M 26.0 364.0 L 49.2 364.0 L 72.4 361.3 L 95.6 364.0 L 118.8 364.0 L 142.0 364.0 L 165.2 364.0 L 188.4 364.0 L 211.6 324.0 L 234.8 364.0 L 258.0 364.0 L 281.2 364.0 L 304.4 364.0 L 327.6 364.0 L 350.8 364.0 L 374.0 364.0 L 374.0 368.0 L 26.0 368.0 Z" fill="url(#msparkFill)"/>
-  <path d="M 26.0 364.0 L 49.2 364.0 L 72.4 361.3 L 95.6 364.0 L 118.8 364.0 L 142.0 364.0 L 165.2 364.0 L 188.4 364.0 L 211.6 324.0 L 234.8 364.0 L 258.0 364.0 L 281.2 364.0 L 304.4 364.0 L 327.6 364.0 L 350.8 364.0 L 374.0 364.0" stroke="#00ff9d" stroke-width="2" fill="none" stroke-linecap="round"/>
-  <circle cx="374.0" cy="364.0" r="3.5" fill="#00ff9d"/>
+  <path d="M 26.0 364.0 L 49.2 364.0 L 72.4 361.3 L 95.6 364.0 L 118.8 364.0 L 142.0 364.0 L 165.2 364.0 L 188.4 364.0 L 211.6 324.0 L 234.8 364.0 L 258.0 364.0 L 281.2 364.0 L 304.4 364.0 L 327.6 364.0 L 350.8 364.0 L 374.0 361.3 L 374.0 368.0 L 26.0 368.0 Z" fill="url(#msparkFill)"/>
+  <path d="M 26.0 364.0 L 49.2 364.0 L 72.4 361.3 L 95.6 364.0 L 118.8 364.0 L 142.0 364.0 L 165.2 364.0 L 188.4 364.0 L 211.6 324.0 L 234.8 364.0 L 258.0 364.0 L 281.2 364.0 L 304.4 364.0 L 327.6 364.0 L 350.8 364.0 L 374.0 361.3" stroke="#00ff9d" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <circle cx="374.0" cy="361.3" r="3.5" fill="#00ff9d"/>
 </svg>
